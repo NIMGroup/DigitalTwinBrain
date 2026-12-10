@@ -1,0 +1,225 @@
+{
+  "application": "Digital Twin Brain",
+  "version": "3.0",
+  "distribution": "GitHub Pages deployment package",
+  "source_commit": "14c743b020e179dbe77b67e92a3880cb4dbf741a",
+  "export_date": "2026-12-10",
+  "publishing_directory": "docs",
+  "default_branch": "main",
+  "changes": [
+    "Moved the complete static site and all runtime reference data from dist to docs.",
+    "Anchored loader data URLs to atlas-loader.js for repository-prefix compatibility.",
+    "Added docs/.nojekyll and an official-actions GitHub Pages workflow.",
+    "Adapted local launcher, data rebuilding and numerical checks to docs.",
+    "Included Chinese deployment guidance and retained technical / data license notes.",
+    "Excluded the original Sites hosting identity and Git internals."
+  ],
+  "validation": {
+    "static_resources": "passed",
+    "reference_sha256": "passed",
+    "numerical_scenarios": "passed",
+    "probabilistic_inference": "passed",
+    "http_basepaths": [
+      "/",
+      "/digital-twin-brain/",
+      "/research/dtb/"
+    ],
+    "basepath_data_loads": "passed: 10 HTML resources and 6 reference assets per base path",
+    "workflow_yaml": "passed",
+    "official_action_refs": [
+      "actions/checkout@v6",
+      "actions/configure-pages@v5",
+      "actions/upload-pages-artifact@v4",
+      "actions/deploy-pages@v4"
+    ],
+    "local_starter": "passed",
+    "github_remote_deployment": "not executed; user enables Pages in their target repository"
+  },
+  "files": [
+    {
+      "path": ".github/workflows/deploy-pages.yml",
+      "bytes": 994,
+      "sha256": "36270185da34779d7d0428dc55a0006b22b04ba7c0c6d7c8a90f69f62e1fba2d"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 81,
+      "sha256": "2688b659a34932237b3a935e649240946f48819ccb1c97a50bc4cce0c4865dd8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6469,
+      "sha256": "6e221351fe2a90b29c421c772ae9f4c9bb55e230c8aba115fde4408a74276fbc"
+    },
+    {
+      "path": "START.py",
+      "bytes": 1342,
+      "sha256": "21824aee8e0bb5de5918ef6223c4bea1e7f86e9246eb536013ae0e9fa304b670"
+    },
+    {
+      "path": "START_Windows.cmd",
+      "bytes": 61,
+      "sha256": "8d7105a30e51765fb8770dfacfa054de4848431277f6abe2e04e20804496d2f5"
+    },
+    {
+      "path": "START_macOS.command",
+      "bytes": 64,
+      "sha256": "aefc390b84afdd8bc33555a033cb9d9fd0466df2ce24e9408fead69fb0c1ec01"
+    },
+    {
+      "path": "TECHNICAL_NOTES.md",
+      "bytes": 4422,
+      "sha256": "88b69abf065d7141488b2fc1fa87536b67823c4c1f022ea749878d782572fef8"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/app.js",
+      "bytes": 53066,
+      "sha256": "00229d4f87d9455509f949f3cbd53afb1064b01013be6e48c80d4de17808714d"
+    },
+    {
+      "path": "docs/atlas-loader.js",
+      "bytes": 1692,
+      "sha256": "380bd0a84fea7776bba5263871b97a4225e8330f464c4cd7d9a3c2f4e13e608b"
+    },
+    {
+      "path": "docs/catalog.js",
+      "bytes": 12465,
+      "sha256": "2de64c97de1353e2491e1863818cf3c7f4a85e6c6457fed7f983d57cd0883243"
+    },
+    {
+      "path": "docs/data/HCP842-LICENSE.txt",
+      "bytes": 317,
+      "sha256": "a89813aa6bf3790f738147579c43dcd868e8059f08bfa0ccdf002fc6c30e9295"
+    },
+    {
+      "path": "docs/data/HCP842-README.txt",
+      "bytes": 1200,
+      "sha256": "a2f1db1f6c5abc328e29147fd65b352ea062a83d09610442688ce1f2abe47db6"
+    },
+    {
+      "path": "docs/data/Hansen-receptors-LICENSE.md",
+      "bytes": 20849,
+      "sha256": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1"
+    },
+    {
+      "path": "docs/data/NiiVue-LICENSE.txt",
+      "bytes": 1316,
+      "sha256": "604be23eceeef93996165e2cd46eefd4d713f98f1b4a5414ab109516dc1b30bf"
+    },
+    {
+      "path": "docs/data/anatomy.json",
+      "bytes": 2218769,
+      "sha256": "055364085cdb67cebe2b6c59b098543eef2b827dcaca844217d7b5f21476a6c8"
+    },
+    {
+      "path": "docs/data/biology.json",
+      "bytes": 982976,
+      "sha256": "e7264a513f6ddc9b476b34a0222ffeeb4b5d629b2b8e0fe56e00bd194f0427f2"
+    },
+    {
+      "path": "docs/data/provenance.json",
+      "bytes": 8778,
+      "sha256": "f4e59c9d3658351d7088cda31c6a29d8695faf4158553a9d076c7ba9e2ae1e9b"
+    },
+    {
+      "path": "docs/data/t1.bin",
+      "bytes": 1100385,
+      "sha256": "71a265e370ee281bb543875f50dc09833ef39c704abc8ce3640d52a51d63ac04"
+    },
+    {
+      "path": "docs/data/t2.bin",
+      "bytes": 1100385,
+      "sha256": "345d2862cd114b99663436650eb84870d3df1ae810edaf3e341bfa2d3f31dea4"
+    },
+    {
+      "path": "docs/data/tracks.json",
+      "bytes": 1912763,
+      "sha256": "0b2bed980b9cbae66513f5f59f9199f70536dfd2a95179ec53d3bf458e5772c2"
+    },
+    {
+      "path": "docs/engine.js",
+      "bytes": 407,
+      "sha256": "4544a48acc5419b23ba3859569d303441e1b6e7b868dc22287b4076aebee6630"
+    },
+    {
+      "path": "docs/favicon.svg",
+      "bytes": 441,
+      "sha256": "9179d78437971b918bded0e34bcaddb622b48f60e1af7964203ac73221739591"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 22971,
+      "sha256": "21c006bf5cbb0a603a6e69bfe2455f79a1f091b9460073c66e8d4774ec8b0c26"
+    },
+    {
+      "path": "docs/inference.js",
+      "bytes": 2162,
+      "sha256": "1a8491839401b0f132bfff79afd8f28a3ed0e77a9a03273b832c35e34826bd66"
+    },
+    {
+      "path": "docs/lab-engine.js",
+      "bytes": 11171,
+      "sha256": "1e2b883bf8883520c794596e9b335eaf1ac27b598f9042d50dfc64ac0cddcc3d"
+    },
+    {
+      "path": "docs/reference-lab.js",
+      "bytes": 21248,
+      "sha256": "e131eedf4cbf8d26cf6630761ccb8cddf4d3bf2ae709bb7dc80d0c7303be29d3"
+    },
+    {
+      "path": "docs/renderer.js",
+      "bytes": 38616,
+      "sha256": "d7f28414f9d82e89e1e7f4b4c40e1d9b17f91f02197c0e5f40f5de9b06625e80"
+    },
+    {
+      "path": "docs/style.css",
+      "bytes": 60968,
+      "sha256": "52879bd173e241522c66ec36df6abb58106b569b5af150a1395c87bfdadf6c65"
+    },
+    {
+      "path": "scripts/check-pages-paths.mjs",
+      "bytes": 2978,
+      "sha256": "1085adcc1fe19ee8fa34b6644b6bb40990dba989b4fb0985713fd53a6785fbca"
+    },
+    {
+      "path": "scripts/check-pages.py",
+      "bytes": 2235,
+      "sha256": "73fd6b947e04e569b71a8fc3543b779aa4a9175c4a98b080a105eade491cc05a"
+    },
+    {
+      "path": "scripts/check-reference.mjs",
+      "bytes": 3544,
+      "sha256": "385a051deb2776c5c1642f553b65f6d1a19ecb2651537af20c37ec8fd4c41727"
+    },
+    {
+      "path": "scripts/check.mjs",
+      "bytes": 3917,
+      "sha256": "4d23555c0cd121374674190fcc9ae482766cfebf9efd0bf7c1e3b20fa779dd56"
+    },
+    {
+      "path": "scripts/fetch-reference-data.py",
+      "bytes": 538,
+      "sha256": "06c2412ae71e140a1100d63c7890bc788a305c7cf6e96ed19c86f3db52ce8b6a"
+    },
+    {
+      "path": "scripts/prepare-atlas.py",
+      "bytes": 13896,
+      "sha256": "17c84d7a1929fa54e97ce49c7d73d6cbf05ffea6ec917973400e45a4c40f85f6"
+    },
+    {
+      "path": "scripts/reference-sources.json",
+      "bytes": 1968,
+      "sha256": "3329238388fddc14874272b3ed19d0721cd11d17f11db95570a23d45109bff9c"
+    },
+    {
+      "path": "使用说明_请先阅读.md",
+      "bytes": 722,
+      "sha256": "b7fe540b1981a2f8a01b7dc6ed3881ef9f9ebca8eedccecbb714a3c0e83165c2"
+    }
+  ]
+}

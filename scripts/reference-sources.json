@@ -1,0 +1,17 @@
+{
+  "brain.mz3": "https://raw.githubusercontent.com/niivue/niivue/63f1dbc2a89922ee51ee2964bbb94bb831f8a187/packages/niivue/demos/images/mni152_2009.mz3",
+  "aal.nii.gz": "https://raw.githubusercontent.com/niivue/niivue/63f1dbc2a89922ee51ee2964bbb94bb831f8a187/packages/niivue/demos/images/aal.nii.gz",
+  "aal.json": "https://raw.githubusercontent.com/niivue/niivue/63f1dbc2a89922ee51ee2964bbb94bb831f8a187/packages/niivue/demos/images/aal.json",
+  "niivue-license.txt": "https://raw.githubusercontent.com/niivue/niivue/63f1dbc2a89922ee51ee2964bbb94bb831f8a187/LICENSE",
+  "t1.nii": "https://ndownloader.figshare.com/files/5572673?private_link=93216e750d5a7e568bda",
+  "t2.nii": "https://ndownloader.figshare.com/files/5572676?private_link=4b8666116a0128560fb5",
+  "5ht2a.nii": "https://raw.githubusercontent.com/netneurolab/hansen_receptors/f8b41da92a733f99368c1f39d4959731aa1316c1/data/PET_nifti_images/5HT2a_alt_hc19_savli.nii",
+  "gaba.nii": "https://raw.githubusercontent.com/netneurolab/hansen_receptors/f8b41da92a733f99368c1f39d4959731aa1316c1/data/PET_nifti_images/GABAa_flumazenil_hc6_dukart.nii",
+  "d1.nii": "https://raw.githubusercontent.com/netneurolab/hansen_receptors/f8b41da92a733f99368c1f39d4959731aa1316c1/data/PET_nifti_images/D1_SCH23390_hc13_kaller.nii",
+  "receptors-readme.md": "https://raw.githubusercontent.com/netneurolab/hansen_receptors/f8b41da92a733f99368c1f39d4959731aa1316c1/README.md",
+  "receptors-license.md": "https://raw.githubusercontent.com/netneurolab/hansen_receptors/f8b41da92a733f99368c1f39d4959731aa1316c1/LICENSE.md",
+  "6a93.pdb": "https://files.rcsb.org/download/6A93.pdb",
+  "human-neuron.swc": "https://api.brain-map.org/api/v2/well_known_file_download/623320234",
+  "htr2a-expression.json": "https://api.brain-map.org/api/v2/data/query.json?criteria=service%3A%3Ahuman_microarray_expression%5Bprobes%24eq1028606%5D%5Bnum_rows%24eq5000%5D",
+  "../Atlas_80_Bundles.zip": "https://ndownloader.figshare.com/files/13638644"
+}
